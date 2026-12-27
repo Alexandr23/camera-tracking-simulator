@@ -1,0 +1,15 @@
+/backend/target/
+/frontend/node_modules/
+/frontend/dist/
+/media/originals/*
+!/media/originals/.gitkeep
+/media/prepared/**
+!/media/prepared/.gitkeep
+/media/manifests/**
+!/media/manifests/.gitkeep
+/.env
+/.venv/
+/configs/secrets.json
+/configs/local.key
+*.log
+.DS_Store

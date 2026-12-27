@@ -1,0 +1,12 @@
+{
+  "bind_address": "127.0.0.1",
+  "api_port": 8080,
+  "auth_token": null,
+  "media_root": "../media",
+  "default_destination_ip": "127.0.0.1",
+  "preparation_concurrency": 2,
+  "benchmark_mode": false,
+  "pause_preparation_in_benchmark": true,
+  "preview_enabled": false,
+  "metrics_hz": 2.0
+}
